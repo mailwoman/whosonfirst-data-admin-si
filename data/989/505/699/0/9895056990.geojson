@@ -9,7 +9,19 @@
     "geom:bbox":"13.89887,45.61468,13.89887,45.61468",
     "geom:latitude":45.61468,
     "geom:longitude":13.89887,
+    "gn:admin1_code":"35",
+    "gn:asciiname":"Mihele",
+    "gn:country_code":"SI",
+    "gn:dem":371,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":8988870,
+    "gn:latitude":45.61468,
+    "gn:longitude":13.89887,
+    "gn:modification_date":"2014-04-25",
+    "gn:name":"Mihele",
     "gn:population":28,
+    "gn:timezone":"Europe/Ljubljana",
     "iso:country":"SI",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108959549 (Hrpelje-Kozina), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 8988870: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/8988870"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895056990,
-    "wof:lastmodified":1795735123,
+    "wof:lastmodified":1795933123,
     "wof:name":"Mihele",
     "wof:parent_id":1108959549,
     "wof:placetype":"locality",

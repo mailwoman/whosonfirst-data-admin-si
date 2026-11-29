@@ -9,7 +9,19 @@
     "geom:bbox":"15.60221,46.68026,15.60221,46.68026",
     "geom:latitude":46.68026,
     "geom:longitude":15.60221,
+    "gn:admin1_code":"55",
+    "gn:asciiname":"Ciringa",
+    "gn:country_code":"SI",
+    "gn:dem":359,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":8987919,
+    "gn:latitude":46.68026,
+    "gn:longitude":15.60221,
+    "gn:modification_date":"2014-04-25",
+    "gn:name":"Ciringa",
     "gn:population":90,
+    "gn:timezone":"Europe/Ljubljana",
     "iso:country":"SI",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108959469 (Kungota), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 8987919: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/8987919"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895056986,
-    "wof:lastmodified":1795735123,
+    "wof:lastmodified":1795933123,
     "wof:name":"Ciringa",
     "wof:parent_id":1108959469,
     "wof:placetype":"locality",
