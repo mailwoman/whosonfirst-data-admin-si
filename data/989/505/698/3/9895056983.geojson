@@ -9,7 +9,19 @@
     "geom:bbox":"15.38302,46.50644,15.38302,46.50644",
     "geom:latitude":46.50644,
     "geom:longitude":15.38302,
+    "gn:admin1_code":"I8",
+    "gn:asciiname":"Kumen",
+    "gn:country_code":"SI",
+    "gn:dem":938,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":8987000,
+    "gn:latitude":46.50644,
+    "gn:longitude":15.38302,
+    "gn:modification_date":"2014-04-24",
+    "gn:name":"Kumen",
     "gn:population":357,
+    "gn:timezone":"Europe/Ljubljana",
     "iso:country":"SI",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108959679 (Lovrenc na Pohorju), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 8987000: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/8987000"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895056983,
-    "wof:lastmodified":1795735123,
+    "wof:lastmodified":1795933123,
     "wof:name":"Kumen",
     "wof:parent_id":1108959679,
     "wof:placetype":"locality",

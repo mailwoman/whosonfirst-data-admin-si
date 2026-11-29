@@ -9,7 +9,19 @@
     "geom:bbox":"14.52556,46.16984,14.52556,46.16984",
     "geom:latitude":46.16984,
     "geom:longitude":14.52556,
+    "gn:admin1_code":"E3",
+    "gn:asciiname":"Koseze",
+    "gn:country_code":"SI",
+    "gn:dem":347,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":8987271,
+    "gn:latitude":46.16984,
+    "gn:longitude":14.52556,
+    "gn:modification_date":"2014-04-25",
+    "gn:name":"Koseze",
     "gn:population":196,
+    "gn:timezone":"Europe/Ljubljana",
     "iso:country":"SI",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108959923 (Vodice), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 8987271: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/8987271"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895056985,
-    "wof:lastmodified":1795735123,
+    "wof:lastmodified":1795933123,
     "wof:name":"Koseze",
     "wof:parent_id":1108959923,
     "wof:placetype":"locality",

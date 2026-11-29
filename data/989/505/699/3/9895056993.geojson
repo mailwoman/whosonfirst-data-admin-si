@@ -9,6 +9,18 @@
     "geom:bbox":"13.72501,45.59272,13.72501,45.59272",
     "geom:latitude":45.59272,
     "geom:longitude":13.72501,
+    "gn:admin1_code":"P9",
+    "gn:asciiname":"Lazaret",
+    "gn:country_code":"SI",
+    "gn:dem":5,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694583,
+    "gn:latitude":45.59272,
+    "gn:longitude":13.72501,
+    "gn:modification_date":"2017-09-12",
+    "gn:name":"Lazaret",
+    "gn:timezone":"Europe/Ljubljana",
     "iso:country":"SI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108959857 (Ankaran), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694583: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694583"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895056993,
-    "wof:lastmodified":1795735123,
+    "wof:lastmodified":1795933123,
     "wof:name":"Lazaret",
     "wof:parent_id":1108959857,
     "wof:placetype":"locality",

@@ -9,7 +9,19 @@
     "geom:bbox":"14.65201,45.89889,14.65201,45.89889",
     "geom:latitude":45.89889,
     "geom:longitude":14.65201,
+    "gn:admin1_code":"32",
+    "gn:asciiname":"Roznik",
+    "gn:country_code":"SI",
+    "gn:dem":446,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3191493,
+    "gn:latitude":45.89889,
+    "gn:longitude":14.65201,
+    "gn:modification_date":"2026-02-25",
+    "gn:name":"Ro\u017enik",
     "gn:population":46,
+    "gn:timezone":"Europe/Ljubljana",
     "iso:country":"SI",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108959533 (Grosuplje), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3191493: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3191493"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895056979,
-    "wof:lastmodified":1795735123,
+    "wof:lastmodified":1795933123,
     "wof:name":"Ro\u017enik",
     "wof:parent_id":1108959533,
     "wof:placetype":"locality",

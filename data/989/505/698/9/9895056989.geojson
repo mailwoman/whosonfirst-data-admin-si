@@ -9,7 +9,19 @@
     "geom:bbox":"14.92128,46.04998,14.92128,46.04998",
     "geom:latitude":46.04998,
     "geom:longitude":14.92128,
+    "gn:admin1_code":"I5",
+    "gn:asciiname":"Dolgo Brdo",
+    "gn:country_code":"SI",
+    "gn:dem":603,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":8988837,
+    "gn:latitude":46.04998,
+    "gn:longitude":14.92128,
+    "gn:modification_date":"2014-04-25",
+    "gn:name":"Dolgo Brdo",
     "gn:population":30,
+    "gn:timezone":"Europe/Ljubljana",
     "iso:country":"SI",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108959907 (Litija), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 8988837: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/8988837"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895056989,
-    "wof:lastmodified":1795735123,
+    "wof:lastmodified":1795933123,
     "wof:name":"Dolgo Brdo",
     "wof:parent_id":1108959907,
     "wof:placetype":"locality",

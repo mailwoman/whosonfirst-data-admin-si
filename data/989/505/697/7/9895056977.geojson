@@ -9,6 +9,18 @@
     "geom:bbox":"14.13333,46.1,14.13333,46.1",
     "geom:latitude":46.1,
     "geom:longitude":14.13333,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Trata",
+    "gn:country_code":"SI",
+    "gn:dem":442,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3188933,
+    "gn:latitude":46.1,
+    "gn:longitude":14.13333,
+    "gn:modification_date":"2008-11-06",
+    "gn:name":"Trata",
+    "gn:timezone":"Europe/Ljubljana",
     "iso:country":"SI",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108959897 (Gorenja vas-Poljane), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3188933: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3188933"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895056977,
-    "wof:lastmodified":1795735123,
+    "wof:lastmodified":1795933123,
     "wof:name":"Trata",
     "wof:parent_id":1108959897,
     "wof:placetype":"locality",
