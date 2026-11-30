@@ -26,6 +26,12 @@
     "lbl:bbox":"15.8752,46.58373,15.9152,46.62373",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8834358868508: \"3a6b5399-399f-4ad5-87e8-f7f1131ca7a0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8988350
+        "gn:id":8988350,
+        "ovtr:id":"3a6b5399-399f-4ad5-87e8-f7f1131ca7a0"
     },
     "wof:country":"SI",
     "wof:geomhash":"e6e585c30b6866ab163e6c4b588fe304",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209745979,
-    "wof:lastmodified":1566644713,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sv. Trije Kralji v Slov. Gor.",
     "wof:parent_id":1108959829,
     "wof:placetype":"locality",

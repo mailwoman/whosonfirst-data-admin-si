@@ -26,6 +26,12 @@
     "lbl:bbox":"15.21311,46.02367,15.25311,46.06367",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8229841904383: \"d178ba36-b9a8-4b95-bc1d-131208082e0a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -58,6 +64,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":8987915,
+        "ovtr:id":"d178ba36-b9a8-4b95-bc1d-131208082e0a",
         "wk:page":"%C5%A0entjur_na_Polju"
     },
     "wof:country":"SI",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1243008949,
-    "wof:lastmodified":1566645079,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sentjur na Polju",
     "wof:parent_id":1108959927,
     "wof:placetype":"locality",

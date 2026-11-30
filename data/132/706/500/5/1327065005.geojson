@@ -26,6 +26,12 @@
     "lbl:bbox":"15.56187,46.07672,15.60187,46.11672",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8878376626904: \"e6913396-3d66-4770-86fd-54056a575599\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -64,6 +70,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":8987277,
+        "ovtr:id":"e6913396-3d66-4770-86fd-54056a575599",
         "wk:page":"Vrenska_Gorca"
     },
     "wof:country":"SI",
@@ -78,7 +85,7 @@
         }
     ],
     "wof:id":1327065005,
-    "wof:lastmodified":1566644301,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vrenska Gorca",
     "wof:parent_id":1108959581,
     "wof:placetype":"locality",

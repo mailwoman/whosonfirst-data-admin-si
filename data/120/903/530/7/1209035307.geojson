@@ -26,6 +26,12 @@
     "lbl:bbox":"15.04078,45.88827,15.08078,45.92827",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8601786732049: \"7f16d1af-4f7d-403b-ab6d-31950c7d0ebe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -61,6 +67,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":8987724,
+        "ovtr:id":"7f16d1af-4f7d-403b-ab6d-31950c7d0ebe",
         "wk:page":"%C4%8Ce%C5%A1njevek%2C_Trebnje"
     },
     "wof:country":"SI",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1209035307,
-    "wof:lastmodified":1566644696,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cesnjevek",
     "wof:parent_id":85633779,
     "wof:placetype":"locality",

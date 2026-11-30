@@ -26,6 +26,12 @@
     "lbl:bbox":"15.53836,46.0791,15.57836,46.1191",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8018916168934: \"ee0ee498-65da-4c28-b03f-0736f342ef9b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -61,6 +67,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":8988433,
+        "ovtr:id":"ee0ee498-65da-4c28-b03f-0736f342ef9b",
         "wk:page":"Ze%C4%8De_pri_Bu%C4%8Dah"
     },
     "wof:country":"SI",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":1243009219,
-    "wof:lastmodified":1566645083,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zece pri Bucah",
     "wof:parent_id":1108959581,
     "wof:placetype":"locality",

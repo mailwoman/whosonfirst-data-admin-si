@@ -26,6 +26,12 @@
     "lbl:bbox":"15.29202,45.51005,15.33202,45.55005",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8762892093555: \"329ccf08-2d58-4118-b837-33c29c4ac265\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -61,6 +67,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":8989705,
+        "ovtr:id":"329ccf08-2d58-4118-b837-33c29c4ac265",
         "wk:page":"Pobre%C5%BEje%2C_%C4%8Crnomelj"
     },
     "wof:country":"SI",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":1259851099,
-    "wof:lastmodified":1566645192,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pobrezje",
     "wof:parent_id":1108959699,
     "wof:placetype":"locality",

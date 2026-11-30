@@ -26,6 +26,12 @@
     "lbl:bbox":"15.94401,46.61421,15.98401,46.65421",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8460750014953: \"3acd5f47-939c-4e72-9d64-17752f65baf8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -61,6 +67,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":8988357,
+        "ovtr:id":"3acd5f47-939c-4e72-9d64-17752f65baf8",
         "wk:page":"Rodmo%C5%A1ci"
     },
     "wof:country":"SI",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":1292948017,
-    "wof:lastmodified":1566644498,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rodmosci",
     "wof:parent_id":1108959817,
     "wof:placetype":"locality",

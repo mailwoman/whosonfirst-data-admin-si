@@ -26,6 +26,12 @@
     "lbl:bbox":"14.70472,45.92611,14.74472,45.96611",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8400416955107: \"9fdad174-49a1-429a-a339-e299eb44a32a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -64,6 +70,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":3195829,
+        "ovtr:id":"9fdad174-49a1-429a-a339-e299eb44a32a",
         "wk:page":"Mala_Loka_pri_Vi%C5%A1nji_Gori"
     },
     "wof:country":"SI",
@@ -78,7 +85,7 @@
         }
     ],
     "wof:id":1276173281,
-    "wof:lastmodified":1566644572,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mala Loka pri Visnji Gori",
     "wof:parent_id":1108959533,
     "wof:placetype":"locality",

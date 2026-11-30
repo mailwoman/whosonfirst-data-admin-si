@@ -26,6 +26,12 @@
     "lbl:bbox":"13.56659,46.0307,13.60659,46.0707",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8659355605680: \"69b37c96-fb6e-4bdf-93fb-94df9d854c9b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10794013
+        "gn:id":10794013,
+        "ovtr:id":"69b37c96-fb6e-4bdf-93fb-94df9d854c9b"
     },
     "wof:country":"SI",
     "wof:geomhash":"93fe0e072483c7d6bac4980dbf541cfd",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225974965,
-    "wof:lastmodified":1566645264,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zamedvedje",
     "wof:parent_id":1108959537,
     "wof:placetype":"locality",

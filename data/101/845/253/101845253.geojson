@@ -15,6 +15,12 @@
     "lbl:longitude":15.507791,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row spr id=1108959661 name=Selnica ob Dravi: \"Selnica ob Dravi has been its own municipality since 1998, and localadmin 1108959661 Selnica ob Dravi exists under Podravska; the record instead hangs under the Ru\u0161e municipality across the Drava.\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mps:latitude":46.542356,
     "mps:longitude":15.507791,
     "mz:hierarchy_label":1,
@@ -205,9 +211,9 @@
     "src:lbl_centroid":"mapshaper",
     "src:population":"geonames",
     "wof:belongsto":[
-        102191581,
-        1108959611,
         85633779,
+        102191581,
+        1108959661,
         1108959961
     ],
     "wof:breaches":[],
@@ -224,15 +230,15 @@
         {
             "continent_id":102191581,
             "country_id":85633779,
-            "localadmin_id":1108959611,
+            "localadmin_id":1108959661,
             "locality_id":101845253,
             "region_id":1108959961
         }
     ],
     "wof:id":101845253,
-    "wof:lastmodified":1690863744,
+    "wof:lastmodified":1796066469,
     "wof:name":"Selnica ob Dravi",
-    "wof:parent_id":1108959611,
+    "wof:parent_id":1108959661,
     "wof:placetype":"locality",
     "wof:population":1297,
     "wof:population_rank":3,

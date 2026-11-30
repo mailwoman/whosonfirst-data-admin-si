@@ -26,6 +26,12 @@
     "lbl:bbox":"14.98849,45.85939,15.02849,45.89939",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8014756970682: \"fd3ccf71-491b-4704-ad49-de8242e7a9fb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -61,6 +67,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":8988860,
+        "ovtr:id":"fd3ccf71-491b-4704-ad49-de8242e7a9fb",
         "wk:page":"Dolenji_Vrh"
     },
     "wof:country":"SI",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":1259913647,
-    "wof:lastmodified":1566645167,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dolenji Vrh",
     "wof:parent_id":1108959839,
     "wof:placetype":"locality",

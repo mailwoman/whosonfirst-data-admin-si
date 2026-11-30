@@ -26,6 +26,12 @@
     "lbl:bbox":"15.14539,45.95674,15.18539,45.99674",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8197999570702: \"c9e57106-924d-469d-86ed-e5b89af129de\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -64,6 +70,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":8989575,
+        "ovtr:id":"c9e57106-924d-469d-86ed-e5b89af129de",
         "wk:page":"Spodnje_Mladeti%C4%8De"
     },
     "wof:country":"SI",
@@ -78,7 +85,7 @@
         }
     ],
     "wof:id":1242612271,
-    "wof:lastmodified":1566645105,
+    "wof:lastmodified":1796066469,
     "wof:name":"Spodnje Mladetice",
     "wof:parent_id":1108959927,
     "wof:placetype":"locality",

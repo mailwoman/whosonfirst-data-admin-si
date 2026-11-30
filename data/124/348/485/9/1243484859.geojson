@@ -26,6 +26,12 @@
     "lbl:bbox":"15.87222,46.55348,15.91222,46.59348",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8818582502847: \"ad843562-9c56-477e-ac0d-ea37b54abb27\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -64,6 +70,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":3186500,
+        "ovtr:id":"ad843562-9c56-477e-ac0d-ea37b54abb27",
         "wk:page":"Zgornje_Verjane"
     },
     "wof:country":"SI",
@@ -78,7 +85,7 @@
         }
     ],
     "wof:id":1243484859,
-    "wof:lastmodified":1566645114,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zgornje Verjane",
     "wof:parent_id":1108959801,
     "wof:placetype":"locality",

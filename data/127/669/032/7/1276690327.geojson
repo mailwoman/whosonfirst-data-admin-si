@@ -26,6 +26,12 @@
     "lbl:bbox":"15.79083,46.45528,15.83083,46.49528",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8857455954224: \"93615496-33cb-4765-aeb4-b3ca63bbac20\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -64,6 +70,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":3197322,
+        "ovtr:id":"93615496-33cb-4765-aeb4-b3ca63bbac20",
         "wk:page":"Kr%C4%8Devina_pri_Vurbergu"
     },
     "wof:country":"SI",
@@ -78,7 +85,7 @@
         }
     ],
     "wof:id":1276690327,
-    "wof:lastmodified":1566644592,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krcevina pri Vurbergu",
     "wof:parent_id":1108959659,
     "wof:placetype":"locality",

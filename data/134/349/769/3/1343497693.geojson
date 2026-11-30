@@ -26,6 +26,12 @@
     "lbl:bbox":"15.01738,45.52276,15.05738,45.56276",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8215276301299: \"f3550ede-a0fc-42ec-84b1-334526c528a4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -61,6 +67,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":8989893,
+        "ovtr:id":"f3550ede-a0fc-42ec-84b1-334526c528a4",
         "wk:page":"Vimolj_pri_Predgradu"
     },
     "wof:country":"SI",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":1343497693,
-    "wof:lastmodified":1566644419,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vimolj pri Predgradu",
     "wof:parent_id":1108959919,
     "wof:placetype":"locality",

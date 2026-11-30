@@ -26,6 +26,12 @@
     "lbl:bbox":"15.62972,45.8198,15.66972,45.8598",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8403037675329: \"9bf3f416-923f-4a57-98d5-9018b4ae6883\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -67,6 +73,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":3203383,
+        "ovtr:id":"9bf3f416-923f-4a57-98d5-9018b4ae6883",
         "wk:page":"Brezje_pri_Veliki_Dolini"
     },
     "wof:country":"SI",
@@ -81,7 +88,7 @@
         }
     ],
     "wof:id":1327253725,
-    "wof:lastmodified":1566644335,
+    "wof:lastmodified":1796066469,
     "wof:name":"Brezje pri Veliki Dolini",
     "wof:parent_id":1108959585,
     "wof:placetype":"locality",
